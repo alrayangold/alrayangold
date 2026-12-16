@@ -1,16 +1,21 @@
-## Hi there 👋
+# وكالة الريان جولد بلس | Alrayan Gold Plus
 
-<!--
-**alrayangold/alrayangold** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**التقني محمد ياسر محمد** — مؤسس وكالة الريان جولد بلس.
 
-Here are some ideas to get you started:
+مواقع وتطبيقات وحلول ذكاء اصطناعي، تصميم جرافيك، مونتاج، وشبكات وأمن سيبراني.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## لينكات أساسية
+
+- الموقع الرسمي: https://alrayan-gold-plus.hdhyfhslamh480.workers.dev/
+- صفحة المؤسس (السيرة والمشاريع): https://alrayan-gold-plus.hdhyfhslamh480.workers.dev/founder
+- من نحن: https://alrayan-gold-plus.hdhyfhslamh480.workers.dev/about
+- الريان AI — منصة ذكاء اصطناعي بالعربي: https://alrayan-ai.vercel.app/
+- الريان لينك — اختصار الروابط: https://alrayan-links.vercel.app/
+
+## مشاريع
+
+- الريان AI: محادثة وصور وصوت وفيديو وتوليد مواقع وألعاب بالعربي.
+- صاحب القرآن: قسم لحفظ وتسميع القرآن.
+- حارس الوقت: تطبيق لمتابعة وقت الشاشة.
+- تطبيق ريان AI للأندرويد.
+- قناة «عمك فهمي التقني»: فيديوهات تقنية مبسطة.
